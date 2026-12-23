@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quickstart for GitHub Pages</title>
+<style>
+:root{color-scheme:light;--bg:#fff;--fg:#1f2328;--muted:#59636e;--line:#d1d9e0;--soft:#f6f8fa;--link:#0969da}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0d1117;--fg:#e6edf3;--muted:#9198a1;--line:#3d444d;--soft:#161b22;--link:#4493f8}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:720px;margin:auto;padding:32px 20px 64px}
+h1,h2{line-height:1.25;border-bottom:1px solid var(--line);padding-bottom:.3em}
+h2{margin-top:2em}
+a{color:var(--link)}
+li{margin:.6em 0}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--soft);border-radius:6px}
+code{padding:.15em .35em;font-size:.9em;overflow-wrap:anywhere}
+pre{padding:14px;overflow-x:auto}
+pre code{padding:0}
+.shot{display:block;color:var(--muted);border-left:3px solid var(--line);padding-left:12px;margin-top:8px;font-size:.9em}
+</style>
+</head>
+<body>
+<main>
+<h1>Quickstart for GitHub Pages</h1>
+<p>You can use GitHub Pages to showcase open source projects, host a blog, or even share your résumé. This guide will help get you started on creating your next website.</p>
+
+<h2>Introduction</h2>
+<p>In this guide, you’ll create a user site at <code>&lt;username&gt;.github.io</code>.</p>
+
+<h2>Creating your website</h2>
+<ol>
+<li>In the upper-right corner of any page, select <b>+</b> (Create something new), then click <b>New repository</b>.
+<span class="shot">Screenshot: a GitHub dropdown menu with “New repository” outlined.</span></li>
+<li>Enter <code>username.github.io</code> as the repository name. Replace <code>username</code> with your GitHub username. For example, if your username is <code>octocat</code>, the repository name should be <code>octocat.github.io</code>.
+<span class="shot">Screenshot: the repository name field containing “octocat.github.io”.</span></li>
+<li>Choose a repository visibility. For more information, see <a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories#about-repository-visibility">About repositories</a>.</li>
+<li>Toggle <b>Add README</b> to <b>On</b>.</li>
+<li>Click <b>Create repository</b>.</li>
+<li>Under your repository name, click <b>⚙ Settings</b>. If you cannot see the “Settings” tab, select the <b>⋯</b> dropdown menu, then click <b>Settings</b>.
+<span class="shot">Screenshot: the repository tabs with “Settings” highlighted.</span></li>
+<li>In the “Code, planning, and automation” section of the sidebar, click <b>Pages</b>.</li>
+<li>Under “Build and deployment”, under “Source”, select <b>Deploy from a branch</b>.</li>
+<li>Under “Build and deployment”, under “Branch”, use the branch dropdown menu and select a publishing source.
+<span class="shot">Screenshot: Pages settings with the branch menu, labeled “None”, outlined.</span></li>
+<li>Optionally, open the <code>README.md</code> file of your repository. The <code>README.md</code> file is where you will write the content for your site. You can edit the file or keep the default content for now.</li>
+<li>Visit <code>username.github.io</code> to view your new website. Note that it can take up to 10 minutes for changes to your site to publish after you push the changes to GitHub.</li>
+</ol>
+
+<h2>Changing the title and description</h2>
+<p>By default, the title of your site is <code>username.github.io</code>. You can change the title by editing the <code>_config.yml</code> file in your repository. You can also add a description for your site.</p>
+<ol>
+<li>Click the <b>Code</b> tab of your repository.</li>
+<li>In the file list, check whether <code>_config.yml</code> exists. If it does not exist, create a new file named <code>_config.yml</code>.</li>
+<li>In the file list, click <code>_config.yml</code> to open the file.</li>
+<li>Click <b>✎</b> (the edit icon) to edit the file.</li>
+<li>The <code>_config.yml</code> file already contains a line that specifies the theme for your site. Add a new line with <code>title:</code> followed by the title you want. Add a new line with <code>description:</code> followed by the description you want. For example:
+<pre><code>theme: jekyll-theme-minimal
+title: Octocat's homepage
+description: Bookmark this to keep an eye on my project updates!</code></pre></li>
+<li>When you are finished editing the file, click <b>Commit changes</b>.</li>
+</ol>
+
+<h2>Next steps</h2>
+<p>You’ve successfully created, personalized, and published your first GitHub Pages website, but there’s so much more to explore! Here are some helpful resources for taking your next steps with GitHub Pages:</p>
+<ul>
+<li><a href="https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-content-to-your-github-pages-site-using-jekyll#about-content-in-jekyll-sites">Adding content to your GitHub Pages site using Jekyll</a>: This guide explains how to add additional pages to your site.</li>
+<li><a href="https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site">Configuring a custom domain for your GitHub Pages site</a>: You can host your site on GitHub’s <code>github.io</code> domain or your own custom domain.</li>
+</ul>
+</main>
+</body>
+</html>
